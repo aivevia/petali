@@ -44,3 +44,7 @@ Ofereça flores virtuais, buquês personalizados e mensagens românticas em 16 i
 
 This repository presents the application.
 The source code is proprietary.
+
+## 📲 Download
+
+[![App Store](https://img.shields.io/badge/Download-App%20Store-black?logo=apple)](https://apps.apple.com/it/app/petali-fiori-mama-non-mama/id6832266218)
