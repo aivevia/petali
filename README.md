@@ -48,3 +48,9 @@ The source code is proprietary.
 ## 📲 Download
 
 [![App Store](https://img.shields.io/badge/Download-App%20Store-black?logo=apple)](https://apps.apple.com/it/app/petali-fiori-mama-non-mama/id6832266218)
+
+## Galleria
+
+![Petali](Petali_%20Un%20Fiore%20d%E2%80%99Amore.png)
+![M'ama non m'ama](Petali_%20%C2%ABM%E2%80%99ama%2C%20non%20m%E2%80%99ama%C2%BB.png)
+![Anteprima](WhatsApp%20Image%202026-11-27%20at%2021.32.33.jpeg)
